@@ -1,0 +1,43 @@
+/* Centering the main interface */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+    font-family: Arial, sans-serif;
+}
+
+/* Defining the box size and its default background color */
+#color-box {
+    width: 250px;
+    height: 250px;
+    background-color: #34495e; /* Default dark slate color */
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease; /* Smooth color transition */
+}
+
+/* Designing an appealing button */
+#change-color-btn {
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #007bff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+/* Button hover and active feedback states */
+#change-color-btn:hover {
+    background-color: #0056b3;
+}
+
+#change-color-btn:active {
+    transform: scale(0.98);
+}
